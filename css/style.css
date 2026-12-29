@@ -88,7 +88,7 @@ section,.contact{padding:clamp(72px,9vw,132px) max(5vw,20px)}
 .nap img{width:100%}
 .nap:focus-visible{outline-offset:-10px}
 .rope{position:absolute;height:9px;width:60vw;border:solid var(--bark);border-width:2.500px 0;background:repeating-linear-gradient(115deg,#a57a3d 0 7px,#6e4a20 7px 10px)}
-.rope.l{right:97%;top:7%;transform-origin:100% 50%;rotate:9deg}
+.rope.l{right:97%;top:9%;transform-origin:100% 50%;rotate:9deg}
 .rope.r{left:96.500%;top:1.500%;transform-origin:0 50%;rotate:-7deg}
 .zzz{position:absolute;left:37%;top:15%;font:italic 800 1.900rem/1 var(--body)}
 .zzz b{position:absolute;opacity:0;animation:zzz 5.400s infinite}
